@@ -1,0 +1,5 @@
+com/example/niceapp/service/BookService.class
+com/example/niceapp/controller/BookController.class
+com/example/niceapp/model/Book.class
+com/example/niceapp/repository/BookRepository.class
+com/example/niceapp/NiceAppApplication.class
