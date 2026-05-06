@@ -1,7 +1,7 @@
-package com.example.niceapp.service;
+package com.example.fullstackapp.service;
 
-import com.example.niceapp.model.Book;
-import com.example.niceapp.repository.BookRepository;
+import com.example.fullstackapp.model.Book;
+import com.example.fullstackapp.repository.BookRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.example.niceapp.model;
+package com.example.fullstackapp.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

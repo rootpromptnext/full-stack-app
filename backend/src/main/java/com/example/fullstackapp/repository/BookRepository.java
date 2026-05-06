@@ -1,6 +1,6 @@
-package com.example.niceapp.repository;
+package com.example.fullstackapp.repository;
 
-import com.example.niceapp.model.Book;
+import com.example.fullstackapp.model.Book;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface BookRepository extends JpaRepository<Book, Long> {

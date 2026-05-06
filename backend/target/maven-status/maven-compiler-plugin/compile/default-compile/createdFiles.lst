@@ -1,5 +1,5 @@
-com/example/niceapp/service/BookService.class
-com/example/niceapp/controller/BookController.class
-com/example/niceapp/model/Book.class
-com/example/niceapp/repository/BookRepository.class
-com/example/niceapp/NiceAppApplication.class
+com/example/fullstackapp/service/BookService.class
+com/example/fullstackapp/model/Book.class
+com/example/fullstackapp/controller/BookController.class
+com/example/fullstackapp/repository/BookRepository.class
+com/example/fullstackapp/NiceAppApplication.class

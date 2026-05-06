@@ -1,5 +1,5 @@
-/home/prayag/nice-app/backend/src/main/java/com/example/niceapp/service/BookService.java
-/home/prayag/nice-app/backend/src/main/java/com/example/niceapp/NiceAppApplication.java
-/home/prayag/nice-app/backend/src/main/java/com/example/niceapp/model/Book.java
-/home/prayag/nice-app/backend/src/main/java/com/example/niceapp/controller/BookController.java
-/home/prayag/nice-app/backend/src/main/java/com/example/niceapp/repository/BookRepository.java
+/home/prayag/github/full-stack-app/backend/src/main/java/com/example/fullstackapp/repository/BookRepository.java
+/home/prayag/github/full-stack-app/backend/src/main/java/com/example/fullstackapp/controller/BookController.java
+/home/prayag/github/full-stack-app/backend/src/main/java/com/example/fullstackapp/model/Book.java
+/home/prayag/github/full-stack-app/backend/src/main/java/com/example/fullstackapp/NiceAppApplication.java
+/home/prayag/github/full-stack-app/backend/src/main/java/com/example/fullstackapp/service/BookService.java

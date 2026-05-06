@@ -1,7 +1,7 @@
-package com.example.niceapp.controller;
+package com.example.fullstackapp.controller;
 
-import com.example.niceapp.model.Book;
-import com.example.niceapp.service.BookService;
+import com.example.fullstackapp.model.Book;
+import com.example.fullstackapp.service.BookService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
